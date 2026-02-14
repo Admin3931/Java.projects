@@ -1,0 +1,116 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner myObj = new Scanner(System.in);
+        System.out.println("Hello, Player! Enter your username:");
+        String userName = myObj.nextLine();
+        System.out.println("Welcome, " + userName + "!");
+        System.out.println("What's 9 + 10?");
+        int riddle1 = myObj.nextInt();
+        if (riddle1 == 19) {
+            System.out.println(
+                    "1. You're behind on your times! But, we'll let it slide. IQ: 100 if you did it in 1.5 seconds or less.");
+        } else if (riddle1 == 21) {
+            System.out.println("Correct! You can keep playing, so yay, I guess. IQ: OG");
+        } else {
+            System.out.println("Wrong, you bozo!");
+            System.exit(0);
+        }
+        System.out.println("2. This is an arrow: -> \nIf:\n9->90\n8->72\nand 7->56, what is 4->?");
+        int riddle2 = myObj.nextInt();
+        if (riddle2 == 20) {
+            System.out.println("Good job. IQ: 101");
+        } else {
+            System.out.println("Wrong, you lose" + userName + "!");
+            System.exit(0);
+        }
+        System.out.println("3. What is the answer to the Ultimate Question of Life, The Universe, and Everything?");
+        int riddle3 = myObj.nextInt();
+        if (riddle3 == 42) {
+            System.out.println("Correctomundo! IQ: 102");
+        } else {
+            System.out.println("Couldn't blame ya for not knowing... you lose.");
+            System.exit(0);
+        }
+        System.out.println("4. What is the closest fraction to pi?");
+        String riddle4 = myObj.nextLine();
+        if (riddle4 == ("22/7")) {
+            System.out.println("You're a smartie! IQ: 103");
+        } else if (riddle4 == ("3.14")) {
+            System.out.println("THATS NOT A FRACTION YOU STUP-");
+            System.exit(0);
+        } else {
+            System.out.println("Nope. You lose ;D");
+            System.out.println("This qestion is broken, so it doesn't matter. IQ: 103");
+        }
+
+        System.out.println("5. Finish the sentence: Real coders use...");
+        String riddle5 = myObj.nextLine();
+        if (riddle5.equals("AI")) {
+            System.out.println("We used it. IQ: 104");
+        } else {
+            System.out.println("Wrong, you lose.");
+            System.exit(0);
+        }
+        System.out.println("GENERAL KNOWLEDGE TIME!");
+        System.out.println("6. What is the capital of South Africa?");
+        String riddle6 = myObj.nextLine();
+        if (riddle6.equals("Bloemfontein, Cape Town, and Pretoria")) {
+            // The answers do not have to be in this order, but they must all be there.
+            System.out.println("Correct! You weren't tricked by the trick question. IQ: 105");
+        } else if (riddle6.equals("Pretoria") || riddle6.equals("Cape Town") || riddle6.equals("Bloemfontein")) {
+            System.out.println("Correct, but there are 3. IQ: 105");
+        } else {
+            System.out.println("Wrong, you lose.");
+            System.exit(0);
+        }
+        System.out.println("7. What is the largest planet in our solar system?");
+        String riddle7 = myObj.nextLine();
+        if (riddle7.equals("Jupiter")) {
+            System.out.println("Correct! IQ: 106");
+        } else {
+            System.out.println("Wrong, you lose.");
+            System.exit(0);
+        }
+        System.out.println("8. What is the smallest country in the world?");
+        String riddle8 = myObj.nextLine();
+        if (riddle8.equals("Vatican City") || riddle8.equals("Holy See") || riddle8.equals("Vatican")) {
+            System.out.println("Correct! IQ: 107");
+        } else {
+            System.out.println("Wrong, you lose.");
+            System.exit(0);
+        }
+        System.out.println("9. What is the longest river in the world?");
+        String riddle9 = myObj.nextLine();
+        if (riddle9.equals("Nile River")) {
+            System.out.println("Correct! IQ: 108");
+        } else {
+            System.out.println("You're in de-Nile.");
+            System.exit(0);
+        }
+        System.out.println("10. What is the largest ocean on Earth?");
+        String riddle10 = myObj.nextLine();
+        if (riddle10.equals("Pacific")) {
+            System.out.println("Correct! IQ: 109");
+            System.out.println("One last question");
+        } else {
+            System.out.println("Wrong, you lose.");
+            System.exit(0);
+        }
+
+        System.out.println("Name a new wonder of the world:");
+        String riddle11 = myObj.nextLine();
+        if (riddle11.equals("Christ the Redeemer") || riddle11.equals("Leaning Tower of Pisa")
+                || riddle11.equals("Taj Mahal")
+                || riddle11.equals("Great Wall of China") || riddle11.equals("Chichen Itza")
+                || riddle11.equals("Petra") || riddle11.equals("Machu Picchu")) {
+            System.out.println("Correct! IQ: 110");
+            System.out.println(
+                    "Congratulations, " + userName + "! You completed the quiz with an IQ of 110!");
+        } else {
+            System.out.println("Wrong, you lose.");
+            System.exit(0);
+        }
+    }
+}
